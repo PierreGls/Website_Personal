@@ -12,6 +12,7 @@ const FILTERS = [
   { key: 'VR', tag: 'VR' },
   { key: 'MR', tag: 'MR' },
   { key: 'Game', tag: 'Games' },
+  { key: 'Web', tag: 'Web' },
 ];
 
 const $ = (id) => document.getElementById(id);
@@ -55,12 +56,13 @@ function kindOf(project) {
   if (tags.includes('MR')) return { label: 'MR experience', dot: 'pink' };
   if (tags.includes('VR')) return { label: 'VR experience', dot: 'orange' };
   if (tags.includes('Games')) return { label: 'Game', dot: 'green' };
+  if (tags.includes('Web')) return { label: 'Web project', dot: 'cyan' };
   return { label: 'Interactive', dot: 'violet' };
 }
 
 // Tags that are not already expressed by the chip, e.g. "Unity · Games"
 function secondaryTags(project) {
-  const skip = new Set(['AR', 'VR', 'MR', 'Social Media', 'Others']);
+  const skip = new Set(['AR', 'VR', 'MR', 'Web', 'Social Media', 'Others']);
   return project.tags.filter((tag) => !skip.has(tag));
 }
 
