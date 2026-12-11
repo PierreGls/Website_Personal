@@ -95,6 +95,19 @@
       "logoUrl": "https://uxl3qgedj26hf0x6.public.blob.vercel-storage.com/projects/Austerio's%20Website/icon.png"
     },
     {
+      "id": "OT_3",
+      "name": "Personal's Website",
+      "description": "This website",
+      "tags": [
+        "Web"
+      ],
+      "links": {
+        "demo": "https://pierre-galusportfolio.vercel.app/index.html"
+      },
+      "videoUrl": "https://uxl3qgedj26hf0x6.public.blob.vercel-storage.com/projects/Personal%27s%20Website/preview.mp4",
+      "logoUrl": "../assets/images/favicon/favicon.png"
+    },
+    {
       "id": "GA_1",
       "name": "Voodoo",
       "description": "Playable ads on Mob Control, the biggest game of Voodoo",
@@ -105,6 +118,20 @@
       "links": {},
       "videoUrl": "https://uxl3qgedj26hf0x6.public.blob.vercel-storage.com/projects/Voodoo/preview.mp4",
       "logoUrl": "https://uxl3qgedj26hf0x6.public.blob.vercel-storage.com/projects/Voodoo/icon.png"
+    },
+    {
+      "id": "GA_2",
+      "name": "Equideow",
+      "description": "I worked as a game developer during 4 months on this web game called Equideow.",
+      "tags": [
+        "Web",
+        "Games"
+      ],
+      "links": {
+        "demo": "https://www.equideow.com/"
+      },
+      "logoUrl": "https://uxl3qgedj26hf0x6.public.blob.vercel-storage.com/projects/Equideow/icon.png"
+      
     },
     {
       "id": "AR_1",
